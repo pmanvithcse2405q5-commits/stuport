@@ -1,6 +1,6 @@
 # 👋 Hi, I'm P.Manvith
 
- |developer| 🌱 Lifelong Learner
+ |developer|  Lifelong Learner
 
 Welcome to my GitHub portfolio! I'm passionate about learning new technologies, building projects, and improving my programming skills.
 
