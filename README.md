@@ -1,6 +1,6 @@
 # 👋 Hi, I'm P.Manvith
 
- |😎 politics| 🌱 Lifelong Learner
+ |developer| 🌱 Lifelong Learner
 
 Welcome to my GitHub portfolio! I'm passionate about learning new technologies, building projects, and improving my programming skills.
 
@@ -24,7 +24,7 @@ Welcome to my GitHub portfolio! I'm passionate about learning new technologies, 
 - C++
 - JavaScript
 
-### Web Technologies
+### 👨‍💻  Web Technologies
 - HTML5
 - CSS3
 - Bootstrap
